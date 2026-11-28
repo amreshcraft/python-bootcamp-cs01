@@ -3,6 +3,7 @@ import mysql.connector as sql
 def getConnection():
     return sql.connect(host="localhost",user="root",password="1234", database="subset")
 
+
 def Create():
     conn  = getConnection()
     pointer = conn.cursor()
