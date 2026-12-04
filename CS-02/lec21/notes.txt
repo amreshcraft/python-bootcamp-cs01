@@ -1,0 +1,11 @@
+
+    id = int(input("Enter expense id: "))
+    title = input("Enter your expense title: ")
+    price = float(input("Enter your expense price : "))
+    
+    query = f"INSERT INTO kharcha(id,title,price) VALUES ({id},'{title}',{price})" # always use formatted stringh to build sql query 
+    pointer = conn.cursor()  # cursor object ab pointer variable m h 
+    pointer.execute(query) # then execute the query by using execute function
+    conn.commit() 
+    pointer.close()  # pointer pehle close hoga conn baad  m hoga becuase pointer conn se hi to bana h 
+    conn.close()

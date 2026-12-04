@@ -1,0 +1,14 @@
+* bodmas rule lagta hai -- left to right follow karo - use bracket
+* practice hard and negative indexing -- slicies
+
+* randint(start,end) === isme dono included hote hai 
+eg = randint(2,2) === 2
+randint(2,4) === options are random = 2,3,4
+
+* f.read(14) --- hum file k 14th character read kr chuke h or 15th ko point krne k liye ready hai
+
+* median -- sort krne k baad bich wali value hoti hai 
+
+
+
+
